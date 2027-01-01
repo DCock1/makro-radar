@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T06:00:00Z",
-  "gdpLastUpdated": "2026-10-03T06:05:45Z",
+  "lastUpdated": "2027-01-01T07:10:00Z",
+  "gdpLastUpdated": "2027-01-01T07:10:00Z",
   "currencies": [
     {
       "code": "USD",
@@ -14,13 +14,13 @@
       "nextMeeting": "2027-01-26",
       "rateOutlook": "Das FOMC erhöht am 9. Dezember 2026 einstimmig die Fed-Funds-Target-Range um 25 Basispunkte auf 4.00–4.25%. Die Inflation bleibt erhöht, während die Wirtschaft kräftig wächst. Die Haltung bleibt hawkish und datenabhängig. Nächster Termin: FOMC-Sitzung 26.–27. Januar 2027.",
       "gdp": {
-        "current": 2.2,
-        "forecast2026": 2.3,
-        "forecast2027": 2.2,
+        "current": 2.3,
+        "forecast2026": 2.5,
+        "forecast2027": 2.4,
         "previousYear": 2.8,
-        "qoq": 0.6,
-        "trend": "stable",
-        "source": "BEA GDP Q2 2026; IMF WEO Update (Jul 2026)"
+        "qoq": 1.0,
+        "trend": "accelerating",
+        "source": "BEA GDP Q3 2026 (3rd est.), FRED GDPC1; OECD EO (Dec 2026)"
       }
     },
     {
@@ -35,13 +35,13 @@
       "nextMeeting": "2027-02-03",
       "rateOutlook": "Der EZB-Rat erhöht am 17. Dezember 2026 die drei Leitzinsen um 25 Basispunkte; der Einlagensatz steigt auf 2.75% (Hauptrefinanzierung 2.90%, Spitzenrefinanzierung 3.15%) mit Wirkung zum 23. Dezember. Die anhaltend höheren Energiepreise verstärken die Inflationsrisiken, während sich das Wachstum verlangsamt. Die EZB bleibt datenabhängig und entscheidet Sitzung für Sitzung ohne festgelegten Zinspfad; die Haltung bleibt hawkish. Nächster geldpolitischer Ratstermin: 3.–4. Februar 2027.",
       "gdp": {
-        "current": 1.2,
-        "forecast2026": 0.9,
+        "current": 1.3,
+        "forecast2026": 1.1,
         "forecast2027": 1.4,
         "previousYear": 1.5,
-        "qoq": 0.6,
+        "qoq": 0.4,
         "trend": "accelerating",
-        "source": "Eurostat Q2 2026; ECB projections (Sep 2026)"
+        "source": "Eurostat Q3 2026; Eurosystem projections (Dec 2026)"
       }
     },
     {
@@ -56,13 +56,13 @@
       "nextMeeting": "2027-02-04",
       "rateOutlook": "Das MPC hält die Bank Rate am 17. Dezember 2026 mit 5–4 Stimmen bei 4.00%; vier Mitglieder bevorzugen eine Erhöhung auf 4.25%. Nach der Erhöhung im November hält die Mehrheit einen weiteren sofortigen Schritt nicht für gerechtfertigt, schließt eine Erhöhung bereits im Februar aber nicht aus. Die Kommunikation bleibt restriktiv und datenabhängig; die Haltung bleibt hawkish. Nächster Zinsentscheid: 4. Februar 2027.",
       "gdp": {
-        "current": 1.4,
-        "forecast2026": 1.2,
-        "forecast2027": 1.3,
+        "current": 1.8,
+        "forecast2026": 1.6,
+        "forecast2027": 1.2,
         "previousYear": 1.4,
-        "qoq": 0.5,
-        "trend": "slowing",
-        "source": "ONS Q2 2026; BNP Paribas (Sep 2026)"
+        "qoq": 0.6,
+        "trend": "accelerating",
+        "source": "ONS QNA Q3 2026; OECD EO (Dec 2026)"
       }
     },
     {
@@ -77,13 +77,13 @@
       "nextMeeting": "2027-02-09",
       "rateOutlook": "Der RBA-Vorstand hält den Cash Rate Target am 8. Dezember 2026 einstimmig bei 4.85%. Die Inflation bleibt hoch und breit angelegt; sie dürfte für den Großteil von 2027 über 3% liegen. Der Vorstand hält restriktive Finanzbedingungen vorerst für angemessen und entscheidet datenabhängig. Die Haltung bleibt hawkish. Nächster Zinsentscheid: 9. Februar 2027.",
       "gdp": {
-        "current": 2.1,
-        "forecast2026": 1.9,
-        "forecast2027": 1.6,
+        "current": 1.9,
+        "forecast2026": 2.0,
+        "forecast2027": 1.3,
         "previousYear": 1.3,
-        "qoq": 0.4,
+        "qoq": 0.3,
         "trend": "slowing",
-        "source": "ABS Q2 2026; IMF Article IV (Sep 2026)"
+        "source": "ABS Q3 2026; OECD EO (Dec 2026)"
       }
     },
     {
@@ -99,12 +99,12 @@
       "rateOutlook": "Der RBNZ-MPC erhöht den Official Cash Rate am 9. Dezember 2026 im Konsens um 25 Basispunkte auf 3.00%. Hohe Kraftstoffpreise und ein schwächerer NZ-Dollar erhöhen den kurzfristigen Inflationsdruck; weitere OCR-Erhöhungen könnten nötig sein, ihr Zeitpunkt bleibt jedoch unsicher. Die Haltung bleibt hawkish und datenabhängig. Nächster OCR-Entscheid: 10. Februar 2027.",
       "gdp": {
         "current": 1.7,
-        "forecast2026": 1.7,
-        "forecast2027": 2.6,
+        "forecast2026": 2.3,
+        "forecast2027": 2.5,
         "previousYear": -0.3,
-        "qoq": 0.2,
-        "trend": "slowing",
-        "source": "Stats NZ GDP June 2026; ANZ QEO (Aug 2026)"
+        "qoq": 0.3,
+        "trend": "accelerating",
+        "source": "Stats NZ GDP Sep 2026; OECD EO (Dec 2026)"
       }
     },
     {
@@ -119,13 +119,13 @@
       "nextMeeting": "2027-03-18",
       "rateOutlook": "Die SNB lässt den SNB-Leitzins am 10. Dezember 2026 unverändert bei 0%. Sie sieht bislang nur einen leichten Anstieg des mittelfristigen Inflationsdrucks und bleibt bei Bedarf zu Devisenmarktinterventionen bereit; bei Bedarf will sie die Geldpolitik anpassen. Die Haltung bleibt dovish und aufmerksam gegenüber Zweitrundeneffekten. Nächster Termin: geldpolitische Lagebeurteilung am 18. März 2027.",
       "gdp": {
-        "current": 1.9,
-        "forecast2026": 1.7,
-        "forecast2027": 1.6,
+        "current": 2.5,
+        "forecast2026": 1.9,
+        "forecast2027": 1.4,
         "previousYear": 1.5,
-        "qoq": 1.5,
+        "qoq": 0.2,
         "trend": "accelerating",
-        "source": "SECO GDP Q2 2026; Swiss government forecast (Sep 2026)"
+        "source": "SECO GDP Q3 2026 (sport-adj.); OECD EO (Dec 2026)"
       }
     },
     {
@@ -140,13 +140,13 @@
       "nextMeeting": "2027-01-27",
       "rateOutlook": "Die Bank of Canada erhöht den Zielwert für den Overnight Rate am 9. Dezember 2026 um 25 Basispunkte auf 2.75% (Bank Rate 3.00%, Einlagensatz 2.70%). Sie will so breit angelegte, anhaltende Preisdruckeffekte begrenzen; der künftige Zinspfad richtet sich nach Daten, Wachstum, Inflation und Risikoeinschätzung. Die Haltung bleibt hawkish. Nächster Zinsentscheid: 27. Januar 2027.",
       "gdp": {
-        "current": 1.0,
+        "current": 1.6,
         "forecast2026": 0.9,
-        "forecast2027": 1.6,
+        "forecast2027": 1.5,
         "previousYear": 2.0,
-        "qoq": 0.8,
+        "qoq": 0.5,
         "trend": "accelerating",
-        "source": "Statistics Canada/OECD Q2 2026; TD Economics (Sep 2026)"
+        "source": "Statistics Canada Q3 2026; OECD EO (Dec 2026)"
       }
     },
     {
@@ -161,13 +161,13 @@
       "nextMeeting": "2027-01-21",
       "rateOutlook": "Die BoJ erhöht am 18. Dezember 2026 mit 7–2 Stimmen den Zielwert für den unbesicherten Tagesgeldsatz auf rund 1.50%; die Änderung gilt ab 21. Dezember. Sie will den Grad der geldpolitischen Akkommodierung weiter anpassen und den Leitzins abhängig von Wirtschaft, Preisen und Finanzbedingungen schrittweise erhöhen; ein fester Zeitplan fehlt. Die Haltung bleibt hawkish und datenabhängig. Nächster Sitzungstermin: 21.–22. Januar 2027.",
       "gdp": {
-        "current": 0.5,
+        "current": 1.0,
         "forecast2026": 0.9,
-        "forecast2027": 1.0,
+        "forecast2027": 0.8,
         "previousYear": 1.3,
-        "qoq": 0.4,
-        "trend": "recovering",
-        "source": "OECD GDP Q2 2026; Cabinet Office; Dai-ichi Life RI (Sep 2026)"
+        "qoq": -0.2,
+        "trend": "slowing",
+        "source": "Cabinet Office Q3 2026 (2nd est.); OECD EO (Dec 2026)"
       }
     }
   ]
